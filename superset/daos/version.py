@@ -33,7 +33,6 @@ from superset.versioning.queries import (
     current_live_version_uuid,
     current_version_number,
     derive_version_uuid,
-    derive_version_uuid as _derive_version_uuid,  # noqa: F401
     find_active_by_uuid,
     get_version,
     list_change_records_batch,
