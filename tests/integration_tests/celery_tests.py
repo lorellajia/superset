@@ -533,7 +533,7 @@ def test_teardown_with_app_context():
 
 
 def delete_tmp_view_or_table(name: str, ctas_method: CTASMethod):
-    with db.get_engine().begin() as conn:
+    with db.engine.begin() as conn:
         conn.execute(text(f"DROP {ctas_method.name} IF EXISTS {name}"))
 
 
