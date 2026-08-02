@@ -58,7 +58,8 @@ def strip_array_brackets(kql: str) -> str:
     to_remove: set[int] = set()
     depth = 0
     for i in range(len(tokens)):
-        if tokens[i : i + 3] == _OPENING_BRACKET:
+        opening_end = i + 3
+        if tokens[i:opening_end] == _OPENING_BRACKET:
             to_remove.add(i)
             to_remove.add(i + 1)
             depth += 1
