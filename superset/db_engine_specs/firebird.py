@@ -45,7 +45,11 @@ class FirebirdEngineSpec(BaseEngineSpec):
         "connection_examples": [
             {
                 "description": "Local database",
-                "connection_string": "firebird+fdb://SYSDBA:masterkey@192.168.86.38:3050//Library/Frameworks/Firebird.framework/Versions/A/Resources/examples/empbuild/employee.fdb",
+                "connection_string": (
+                    "firebird+fdb://SYSDBA:masterkey@192.168.86.38:3050"
+                    "//Library/Frameworks/Firebird.framework/Versions/A"
+                    "/Resources/examples/empbuild/employee.fdb"
+                ),
             },
         ],
     }
